@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>PricingService.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">order-processing-engine</a> &gt; <a href="index.source.html" class="el_package">com.company.order.service</a> &gt; <span class="el_source">PricingService.java</span></div><h1>PricingService.java</h1><pre class="source lang-java linenums">package com.company.order.service;
+
+import com.company.order.model.Customer;
+
+<span class="fc" id="L5">public class PricingService {</span>
+
+	private static final double GST_RATE = 0.18;
+	private static final double MAX_DISCOUNT = 25.0;
+
+	public double calculateFinalAmount(double baseTotal, Customer customer, boolean festivalOfferEnabled) {
+
+<span class="fc" id="L12">		double discountPercent = 0.0;</span>
+
+<span class="fc bfc" id="L14" title="All 2 branches covered.">		if (baseTotal &gt;= 25000) {</span>
+<span class="fc" id="L15">			discountPercent = 10;</span>
+<span class="pc bpc" id="L16" title="1 of 2 branches missed.">		} else if (baseTotal &gt;= 10000) {</span>
+<span class="fc" id="L17">			discountPercent = 5;</span>
+		}
+
+<span class="pc bpc" id="L20" title="1 of 4 branches missed.">		if (customer != null &amp;&amp; customer.isPremium()) {</span>
+<span class="fc" id="L21">			discountPercent += 5;</span>
+		}
+
+<span class="fc bfc" id="L24" title="All 2 branches covered.">		if (festivalOfferEnabled) {</span>
+<span class="fc" id="L25">			discountPercent += 5;</span>
+		}
+
+<span class="fc" id="L28">		discountPercent = Math.min(discountPercent, 25);</span>
+
+<span class="fc" id="L30">		double discountedAmount = baseTotal * (1 - discountPercent / 100);</span>
+<span class="fc" id="L31">		double totalWithGst = discountedAmount * 1.18;</span>
+
+<span class="fc" id="L33">		return Math.round(totalWithGst * 100.0) / 100.0;</span>
+	}
+
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>

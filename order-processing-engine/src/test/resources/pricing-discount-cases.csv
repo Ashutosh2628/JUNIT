@@ -1,0 +1,7 @@
+baseTotal,isPremium,isFestival,expectedDiscountPercent,expectedFinalAmount
+10000,false,false,5,11210.00
+25000,false,false,10,26550.00
+10000,true,false,10,10620.00
+10000,false,true,10,10620.00
+25000,true,true,20,23600.00
+50000,true,true,20,47200.00

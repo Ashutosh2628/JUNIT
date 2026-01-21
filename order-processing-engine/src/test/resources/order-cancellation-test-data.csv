@@ -1,0 +1,6 @@
+# Format: orderId,customerId,isActive,reason,initialStatus,shouldPass,description
+O001,C001,true,Customer requested cancellation,CREATED,true,Valid cancellation with reason
+O002,C002,true,,CREATED,false,Missing cancellation reason
+O003,C003,true,Damaged goods,CREATED,true,Valid cancellation with damage reason
+O004,C004,true,Changed mind,CREATED,true,Valid cancellation with change mind reason
+O005,C005,false,Inactive customer cancellation,CREATED,true,Inactive customer can cancel own order

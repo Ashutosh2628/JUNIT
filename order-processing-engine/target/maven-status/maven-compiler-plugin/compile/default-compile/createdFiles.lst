@@ -1,0 +1,12 @@
+com\company\order\model\Customer.class
+com\company\order\exception\OrderNotFoundException.class
+com\company\order\exception\InvalidOrderException.class
+com\company\order\service\PricingService.class
+com\company\order\service\ComplianceService.class
+com\company\order\repository\OrderRepository.class
+com\company\order\OrderProcessingEngineApplication.class
+com\company\order\service\OrderServiceImpl.class
+com\company\order\exception\ComplianceViolationException.class
+com\company\order\model\OrderItem.class
+com\company\order\model\OrderStatus.class
+com\company\order\model\Order.class

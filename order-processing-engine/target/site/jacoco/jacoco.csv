@@ -1,0 +1,12 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+order-processing-engine,com.company.order,OrderProcessingEngineApplication,4,0,0,0,2,0,2,0,2,0
+order-processing-engine,com.company.order.service,PricingService,0,57,2,8,0,14,2,5,0,2
+order-processing-engine,com.company.order.service,ComplianceService,0,65,2,14,0,14,2,8,0,2
+order-processing-engine,com.company.order.service,OrderServiceImpl,0,111,1,9,0,25,1,10,0,6
+order-processing-engine,com.company.order.model,Order,0,72,0,2,0,29,0,14,0,13
+order-processing-engine,com.company.order.model,OrderStatus,0,34,0,0,0,3,0,1,0,1
+order-processing-engine,com.company.order.model,Customer,19,17,0,0,8,8,3,5,3,5
+order-processing-engine,com.company.order.model,OrderItem,12,14,0,0,5,7,2,4,2,4
+order-processing-engine,com.company.order.exception,OrderNotFoundException,0,4,0,0,0,2,0,1,0,1
+order-processing-engine,com.company.order.exception,InvalidOrderException,0,4,0,0,0,2,0,1,0,1
+order-processing-engine,com.company.order.exception,ComplianceViolationException,0,4,0,0,0,2,0,1,0,1

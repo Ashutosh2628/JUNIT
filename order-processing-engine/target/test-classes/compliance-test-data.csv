@@ -1,0 +1,11 @@
+# Format: customerId,isActive,isPremium,itemPrice,itemQuantity,shouldPass,description
+C001,true,false,100,1,true,Active standard customer with valid item
+C002,false,false,100,1,false,Inactive customer must fail validation
+C003,true,true,100,1,true,Active premium customer with valid item
+C004,true,false,50,10,true,Active customer with multiple quantities
+C005,true,false,-100,1,false,Negative item price must fail
+C006,true,false,100,-5,false,Negative quantity must fail
+C007,true,false,0,1,false,Zero item price must fail
+C008,true,false,100,0,false,Zero quantity must fail
+C009,true,false,50000,10,true,Valid large order under 500000 limit
+C010,true,false,500000,1,true,Order at maximum limit of 500000
